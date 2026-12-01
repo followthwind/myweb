@@ -1,0 +1,54 @@
+header {
+  display: flex;
+  justify-content: center;
+  height: 20px;
+  width: 100%;
+  background-color: rgb(181, 245, 245);
+  gap: 10px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  padding: 12px;
+}
+
+body {
+  margin: 0%;
+  padding: 0%;
+  background-color: rgb(255, 255, 255);
+}
+
+#cihuy {
+  background-color: blue;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 90vh;
+}
+
+#cihuy2 {
+  justify-content: center;
+  display: inline-flex;
+  width: 100%;
+}
+
+#col1 {
+  background-color: rgb(255, 255, 255);
+  width: 20%;
+}
+
+#col2 {
+  padding: 24px;
+  width: 60%;
+  height: 100vh;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 24px;
+  border-radius: 6px;
+}
+#col3 {
+  background-color: rgb(255, 255, 255);
+  width: 20%;
+}
+
+#cihuy img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
