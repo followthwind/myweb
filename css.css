@@ -63,6 +63,11 @@ body {
   align-items: center;
 }
 
+.fauzan {
+  height: auto;
+  width: auto;
+}
+
 #kotak {
   height: 100px;
   width: 100px;
@@ -81,7 +86,7 @@ body {
   animation-iteration-count: infinite;
   animation-direction: alternate;
   animation-fill-mode: forwards;
-  animation-play-state: paused;
+  animation-play-state: running;
 }
 
 #kotak:hover {
@@ -124,6 +129,12 @@ body {
 #col1 {
   background-color: rgb(255, 255, 255);
   width: 25%;
+  padding-left: 0%;
+}
+
+#col1 img {
+  width: 50%;
+  margin-left: 25%;
 }
 
 #col2 {
