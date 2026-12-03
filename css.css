@@ -9,20 +9,112 @@ header {
   padding: 12px;
 }
 
+.loading {
+  height: 50px;
+  width: 50px;
+  border: 6px solid aqua;
+  border-radius: 4px;
+  box-shadow:
+    0 0 8px aqua,
+    0 0 8px aqua inset;
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  translate: -50% -50%;
+
+  z-index: 10;
+
+  animation: 2s loading ease-in-out infinite;
+}
+
+@keyframes loading {
+  0% {
+    transform: rotateX(0) rotateY(0) rotateZ(0);
+  }
+
+  33% {
+    transform: rotateX(180deg) rotateY(0) rotateZ(0);
+  }
+
+  67% {
+    transform: rotateX(180deg) rotateY(180deg) rotateZ(0);
+  }
+
+  100% {
+    transform: rotateX(180deg) rotateY(180deg) rotateZ(180deg);
+  }
+}
+
 body {
   margin: 0%;
   padding: 0%;
   background-color: rgb(255, 255, 255);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 #cihuy {
-  background-color: blue;
+  /* background-color: blue; */
   display: flex;
   justify-content: center;
   width: 100%;
-  height: 90vh;
+  height: 70vh;
+  align-items: center;
 }
 
+#kotak {
+  height: 100px;
+  width: 100px;
+  background-color: rgb(213, 188, 46);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Poppins;
+
+  color: white;
+
+  animation-duration: 2s;
+  animation-name: spin;
+  animation-timing-function: ease;
+  /* animation-delay: 1s; */
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-fill-mode: forwards;
+  animation-play-state: paused;
+}
+
+#kotak:hover {
+  animation-play-state: running;
+}
+
+@keyframes spin {
+  0% {
+  }
+
+  50% {
+    scale: 5;
+    transform: rotate(0);
+    border-radius: 0%;
+  }
+  80% {
+    transform: rotate(360deg);
+    border-radius: 50%;
+    scale: 5;
+  }
+
+  100% {
+    transform: rotate(360deg);
+    border-radius: 50%;
+    scale: 5;
+  }
+}
+
+#cihuy:hover {
+  background-color: rgb(99, 99, 159);
+  cursor: pointer;
+  animation: ease-in-out;
+}
 #cihuy2 {
   justify-content: center;
   display: inline-flex;
@@ -31,20 +123,19 @@ body {
 
 #col1 {
   background-color: rgb(255, 255, 255);
-  width: 20%;
+  width: 25%;
 }
 
 #col2 {
   padding: 24px;
-  width: 60%;
+  width: 50%;
   height: 100vh;
-  font-family: "Times New Roman", Times, serif;
-  font-size: 24px;
+  font-size: 16px;
   border-radius: 6px;
 }
 #col3 {
   background-color: rgb(255, 255, 255);
-  width: 20%;
+  width: 25%;
 }
 
 #cihuy img {
