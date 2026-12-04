@@ -151,11 +151,21 @@ body {
   justify-content: center;
 }
 
+#slotchild {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  gap: 3%;
+  justify-content: center;
+  align-items: center;
+}
+
 #slot {
   background-color: red;
   width: 70%;
-  height: 20vh;
-  display: inline-flex;
+  height: 30vh;
+  display: flex;
+  flex-direction: column;
   gap: 3%;
   justify-content: center;
   align-items: center;
@@ -165,6 +175,10 @@ body {
   width: 30%;
   height: 80%;
   background-color: black;
+  color: wheat;
+  align-items: center;
+  display: flex;
+  justify-content: center;
 }
 
 #cihuy img {
